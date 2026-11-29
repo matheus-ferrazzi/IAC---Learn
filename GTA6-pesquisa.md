@@ -93,6 +93,19 @@ O que aparece trancado no "acesso vitalício" dele, e a fonte aberta que cobre a
 - Bônus: Paradise Garage (Watson Bay, Ultimate Edition), Shore Court (pré-venda), Crosstown (GTA+)
 - Garagens compradas custam cerca de $160 a $200 mil ⚠️. O troféu *Little Boxes* depende delas.
 
+### Carros para restaurar: coleção de clássicos do Wyman (Ultimate Edition, a partir do Cap. 2)
+**Como funciona:** você não reboca nada. Ache as carcaças enferrujadas de cada modelo, **escaneie com o app WAiNK** do celular, pague o Wyman pelo BuckMe (cerca de $1.500 por serviço) e retire o carro restaurado no ferro-velho dele em Port Gellhorn. São 15 carcaças no total.
+
+| # | Carro | Carcaças | Onde |
+|---|---|---|---|
+| 1 | **'67 Transgressor** (o mais fácil) | 3 | Todas em Port Gellhorn. Uma fica na garagem da casa em frente ao esconderijo Kolt & Associates, a leste da Brooks Boatworks. |
+| 2 | **'70 Riata** | 3 | Shoeless Keys · Key Lento (oeste do Mini Mart, estradinha perto da costa) · Southwind (leste da Zero Mile station, "dente do meio do tridente" no mapa) ⚠️ |
+| 3 | **'64 Mamba GT** | 4 | Gellhorn (garagem da casa isolada ao norte da Leonida State Penitentiary) · Ambrosia (atrás do prédio ao norte do Pay 'n' Spray, garagem branca ao lado do prédio laranja) · outras em Kelly County / norte de Moreau ⚠️ |
+| 4 | **Reynolds Kit Car** | 5 | Salton (Willie's Service Center) · Casanova Island · Wild Hog Point (precisa do *Cut-off Tool*, Cap. 3) · Watson Bay (Donnie's Auto Repair) · Capri |
+| 5 | **'72 Deviant** | 0 | O Wyman te dá depois dos 4 primeiros, sem precisar caçar carcaças |
+
+Fontes: [Leonida Hub](https://leonidahub.org/en/news/gta-6-wyman-s-cars-where-to-scan-every-wreck-and-how-to-restore-them) e [zero1.gg](https://zero1.gg/guides/gta-6-wyman-classic-car-collection-wreck-locations) (as que mais batem entre si), [The Click (15 carcaças)](https://www.theclick.gg/gta-6-wyman-car-locations/), [gta6.house (kit car)](https://gta6.house/guides/gta-6-reynolds-kit-car-locations-wyman), [PC Gamer Riata](https://www.pcgamer.com/games/grand-theft-auto/gta-6-riata-locations/), [PC Gamer Kit Car](https://www.pcgamer.com/games/grand-theft-auto/gta-6-kit-car-locations/), [GamesRadar](https://www.gamesradar.com/games/grand-theft-auto/gta-6-riata-locations-wyman/).
+
 ### Primeiro registro de carro
 - O registro de veículos libera numa missão do **Moses (Cap. 2)**, e o **primeiro registro é grátis**. Use num carro que você vai querer manter.
 - Registros seguintes custam dinheiro (esportivos podem passar de $20.000 ⚠️).
@@ -131,6 +144,8 @@ Fonte: leonida-tracker, que cita PowerPyx. Outro projeto (Flamingo) mostra núme
 
 ## 3. Perdíveis e pontos sem volta, por capítulo
 
+Guias focados em itens perdíveis: [vifieldguide](https://vifieldguide.com/guides/missables/), [hintclue](https://hintclue.com/guides/is-anything-missable), [outputlag](https://outputlag.com/guides/gta-6-missables/), [happygamer](https://happygamer.com/gta-6-missables-176406/). Revistas e livros em geral **mudam de lugar** depois de um ponto sem volta, não somem.
+
 **Regra de ouro:** faça um save manual antes de cada missão listada como "prazo". Segundo a thegameswiki, nada necessário para os 100% é perdível. Outros guias dizem que existe um troféu em risco no Capítulo 1 ⚠️.
 
 ### Capítulo 1: *Just Like Paradise*. Prazo: **Tourist Trap** (aceitar a oferta do Mattia)
@@ -138,7 +153,9 @@ Fonte: leonida-tracker, que cita PowerPyx. Outro projeto (Flamingo) mostra núme
 - [ ] Meditação na varanda da Lucia
 - [ ] H&L .38 do Donnie, na missão *Don Gone*
 - [ ] ⚠️ Dinka Enduro e Crest Kayak (Ultimate Edition), só no Cap. 1 segundo uma fonte
-- [ ] **Guarde pelo menos $5.000 na Family Savings.** Você perde o dinheiro em mãos, o carro Ganado, o esconderijo e os veículos pessoais do Cap. 1.
+- [ ] Óculos de aviador do Donnie, também perdidos depois de *Don Gone*
+- [ ] **Guarde pelo menos $5.000 na Family Savings.** Você perde o dinheiro em mãos e escondido, o Ganado do Jason com as melhorias, o esconderijo e os veículos pessoais do Cap. 1.
+- Carros achados no Cap. 1 **não podem ser registrados** (o registro só libera no Cap. 2). Não se apegue a eles.
 
 ### Capítulo 2: *Paradise Lost*. Prazo: **Checking Out**
 - [ ] Pegar os itens do Starlet Motel (o motel e o oponente "Delights" somem)
@@ -150,6 +167,7 @@ Fonte: leonida-tracker, que cita PowerPyx. Outro projeto (Flamingo) mostra núme
 ### Capítulo 3: *Tits Ass Drug Money*. Prazo: fim de **The Cartel Heist**
 - [ ] *Race Against Yago*: missão com ampulheta, aparece alguns dias de jogo depois de *Bumper to Bumper*, só com o Jason
 - [ ] Continuação do Halifax depois de *Dubious Provenance*. Sem ela você perde as partes 2 e 3 da história dele.
+- [ ] Post no Snapmatic oferecendo **garagem grátis e um 1010 Cheetah único**: some depois de um tempo. Olhe o celular com frequência.
 
 ### Capítulo 4: *Vice City, Baby*. Prazo: **Sunset**
 - [ ] *This Is a Free Call From…*: missão com ampulheta, com a Lucia. Depois de *Child's Play*, troque para a Lucia e atenda a ligação da Shayna.
