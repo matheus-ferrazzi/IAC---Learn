@@ -37,6 +37,75 @@
 
 ---
 
+## 1.1 Categorias pagas do El Professor e onde achar de graça
+
+O que aparece trancado no "acesso vitalício" dele, e a fonte aberta que cobre a mesma coisa. **A melhor fonte gratuita geral é o mapa da [GTABase](https://www.gtabase.com/gta-6/map/)**: tem cerca de 43 categorias filtráveis e dá pra abrir direto numa categoria pelo link `?feature=`.
+
+| Categoria (no site dele) | Número dele | O que achei de graça | Fonte gratuita principal |
+|---|---|---|---|
+| Meditação | 11 | 10 locais (18 meditações), troféu *Positive Mental Attitude* | [PowerPyx](https://www.powerpyx.com/gta-6-all-meditation-spot-locations/), [GTABase](https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards), [Game8](https://game8.co/games/GTA-6/archives/638819) |
+| Laboratórios do Tyrone | 20 | 14 a 20 labs de Kitty Litter (guias divergem), $2.000 cada | [gta6.house (os 20)](https://www.gta6.house/guides/gta-6-kitty-litter-lab-locations), [respec.net](https://www.respec.net/guide/344-gta6-kitty-litter-lab-locations-list-map), [GTABase](https://www.gtabase.com/gta-6/strangers/take-out-kitty-litter) |
+| Containers SCOOP | 158 | 157 no mapa da GTABase (23 containers "grandes" + variantes) | [GTABase `?feature=scoop-container`](https://www.gtabase.com/gta-6/map/?feature=scoop-container), [pro-gamer.gg](https://pro-gamer.gg/gta-6-cut-off-tool-guide-how-to-unlock-open-all-23-scoop-containers/) |
+| Relógios de luxo | 45 | 34 a 35 (troféus/cheats com 10 e 20) | [GTABase `?feature=luxury-watch`](https://www.gtabase.com/gta-6/map/?feature=luxury-watch), [Dexerto](https://www.dexerto.com/wikis/gta-6/watch-locations/), [gta6info wiki](https://gta6info.com/wiki/Luxury_Watches) |
+| Troféus no mapa | 21 | Tesouros do Kenton (47 na GTABase), tanque, estandes etc. | [GTABase `?feature=treasure`](https://www.gtabase.com/gta-6/map/?feature=treasure), [roadmap PowerPyx](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [PlayStationTrophies](https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/) |
+| Meteoritos | 342 | Totais muito divergentes (11 a 70+) ⚠️ | [gtasixvicecity.com](https://gtasixvicecity.com/map/meteorites), [itemlevel (submarinos)](https://itemlevel.net/gta-6-all-underwater-research-facilities-meteorite-locations/), [gta6ops](https://gta6ops.com/collectibles/meteorites/) |
+| Perdíveis | 27 | Ver seção 3 | game-checklists, finalboss, game8 |
+| Carros e garagens grátis | 5 | 4 garagens da história + bônus de edição | [GTABase](https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6), [gta6.house](https://gta6.house/library/locations/garage), [The Click](https://www.theclick.gg/gta-6-best-free-vehicle-locations/) |
+| Melhores para o 1º registro | 20 | Dicas gerais, sem consenso | [games.gg tier list](https://games.gg/grand-theft-auto-vi/guides/best-free-cars-to-get-early-grand-theft-auto-6-tier-list/), [thebestmods](https://thebestmods.com/gta-6/best-free-cars/) |
+
+### Meditação (10 locais)
+- [ ] **Casa do Jason** (Key Lento, varanda, só Jason). **Perdível, faz parte da história.**
+- [ ] **Smooth Sand**: banco de areia na costa oeste de Capri, fora da praia
+- [ ] **Worn Stone**: Emerald River, Camp Moonflower (Kelly County)
+- [ ] **Swamp**: Buckskin Swamp, píer de madeira ao lado de uma torre de observação
+- [ ] **Red Rocks**: Manifest Canyon, onde a ferrovia cruza a rodovia
+- [ ] **Water Wheel**: roda d'água perto da Lawton Co. Paper Mill
+- [ ] **Jutting Cliff**: penhasco ao lado de uma torre com vista para a mina, Mount Kalaga
+- [ ] **Waterfall**: noroeste de Tallaloko, perto da cachoeira
+- [ ] **Seaside**: rochas na praia a leste de Waning Sands
+- [ ] **Ascent**: círculo de pedras no topo do Mount Kalaga. Só aparece depois de todos os outros e precisa do Jason **e** da Lucia.
+- ⚠️ PowerPyx e Beebom dizem que 15 das 18 meditações bastam para os 100%.
+
+### Laboratórios do Tyrone (Kitty Litter)
+- Ficam em La Perle (o 1º, num parque de trailers embaixo da rodovia, a 2 quadras a nordeste do Tyrone), Balsero (vários, um numa garagem com teclado), Vice-Dale (atrás do Gas Mart), Salton, Crosstown, Rockridge (apto 5 na Santiago Ave), NW 9th St e nas docas de La Perle.
+- Depois de todos, vem a missão final *Spin On This*, no laboratório principal do Grayson Motel.
+- Lista completa com os 20: [gta6.house](https://www.gta6.house/guides/gta-6-kitty-litter-lab-locations).
+
+### Containers SCOOP
+- Ficam lacrados até a missão **Meet the Heders** (Cap. 3), que libera o *Cut-off Tool* para Jason e Lucia.
+- 3 containers têm **carros grátis**: pátio ferroviário em North Mariana County (tire a escavadeira da frente antes, pra o Picador sair), circuito de corrida em South Kelly County e Hamlet.
+- Mais detalhes: [Mobalytics (veículos secretos)](https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-secret-scoop-vehicles).
+
+### Relógios de luxo (exemplos confirmados)
+- [ ] **Crowex Octane "Orca"**: Kingpin Bowling (Port Gellhorn), mesinha na sala sudeste ao lado das pistas. Não precisa do código do cofre.
+- [ ] **Crowex Ambassador "Breakfast"**: cofre no térreo do Marbelle Hotel abandonado (Crosstown), **código 955214**. O papel com o código fica no terraço, depois da parte "assombrada".
+- [ ] **Novak Laurent Alcazar**: casa de festa na Dolphin Drive (Key Lento), primeiro quarto à esquerda
+- [ ] **Novak Laurent Argonaut**: vila em Catalan Key ⚠️
+- [ ] **B&G Ark Royal Quantum**: cofre numa casa a noroeste de Manatee's Rest (Mariana County) ⚠️
+- [ ] **B&G Ark Royal Ashore** (o último): dentro de um iate virado na entrada da península de Belpoint
+- Outros citados: Palmer Fishing Warehouse, base da La Polilia Negra, Casa Guardia (Little Cuba), Coconut Cove Court.
+- 10 relógios liberam o cheat *Move Time Forward*, 20 liberam *Pause Time of Day* ⚠️.
+
+### Garagens grátis
+- [ ] **Port Gellhorn Station Garage**: missão *Daily Driver* (Cap. 2)
+- [ ] **Thompson Court Garage** (Ocean Beach, 2 vagas): *Company Cars* (Cap. 4)
+- [ ] **NE 15th Street Garage** (Stockyard, 2 vagas) e **Pegassi Residences** (Tequesta Retreat, 3 vagas): *Operation Savage Glory* (Cap. 5)
+- Bônus: Paradise Garage (Watson Bay, Ultimate Edition), Shore Court (pré-venda), Crosstown (GTA+)
+- Garagens compradas custam cerca de $160 a $200 mil ⚠️. O troféu *Little Boxes* depende delas.
+
+### Primeiro registro de carro
+- O registro de veículos libera numa missão do **Moses (Cap. 2)**, e o **primeiro registro é grátis**. Use num carro que você vai querer manter.
+- Registros seguintes custam dinheiro (esportivos podem passar de $20.000 ⚠️).
+- Citados como boas escolhas: Progen Emerus (melhor no geral), Bravado Buffalo '19 (muscle), Canis Kamacho (resistente). Não há consenso.
+
+### Outros troféus ligados ao mapa
+- *You WAiNKer!*: 100 scans WAiNK
+- *Don't Touch My Deck*: completar 3 dos 18 conjuntos de cartas
+- *Shootist*: os 2 estandes de tiro
+- Roubar um tanque militar: ficam na Mile Zero Air Station
+
+---
+
 ## 2. Totais de coletáveis
 
 Fonte: leonida-tracker, que cita PowerPyx. Outro projeto (Flamingo) mostra números diferentes em alguns itens ⚠️.
@@ -50,10 +119,13 @@ Fonte: leonida-tracker, que cita PowerPyx. Outro projeto (Flamingo) mostra núme
 | Cestas de basquete | 100 |
 | Carros do Wyman | 5 (Ultimate Edition) |
 | Saltos (stunt jumps) | 397 |
-| Meteoritos | não confirmado |
-| Relógios de luxo | 34 (Flamingo) |
+| Meteoritos | não confirmado (11 a 70+ conforme o guia) ⚠️ |
+| Relógios de luxo | 34 a 35 |
 | Naufrágios | 33 (Flamingo) |
-| Pontos de meditação | 2 (Flamingo) ⚠️ (o print do El Professor mostra 11) |
+| Tesouros do Kenton | 47 (GTABase) |
+| Containers SCOOP | 157 (GTABase), sendo 23 containers grandes |
+| Locais de meditação | 10 (18 meditações) |
+| Labs do Tyrone | 14 a 20 ⚠️ |
 
 ---
 
